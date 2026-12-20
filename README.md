@@ -25,3 +25,14 @@ ou chame `$programacao-saved-lessons`.
 
 Alegações dos posts originais (preços, benchmarks, limites) estão marcadas
 como alegações: verifique os valores atuais antes de adotar qualquer ferramenta citada.
+
+## Skills irmãs
+
+Destiladas da mesma coleção de posts salvos:
+
+- [design-saved-lessons](https://github.com/tcalgarotto/design-saved-lessons) — UI/UX, motion e dataviz.
+- [ia-agentes-saved-lessons](https://github.com/tcalgarotto/ia-agentes-saved-lessons) — agentes de IA, MCP e automações.
+
+## Licença
+
+[MIT](LICENSE)
